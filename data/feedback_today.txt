@@ -1,0 +1,20 @@
+2025-12-04 10:15:00 | CUST001 | I am very happy with the service, thanks!
+2025-12-04 11:00:00 | CUST002 | My package is delayed and tracking not updated.
+2025-12-04 11:05:00 | CUST002 | Still not delivered, very disappointed.
+2025-12-04 12:00:00 | CUST003 | Your app keeps crashing during checkout.
+2025-12-04 12:30:00 | CUST004 | Support was quick and resolved my issue.
+2025-12-04 13:10:00 | CUST005 | Received wrong item, need a replacement.
+2025-12-04 13:45:00 | CUST006 | Checkout was smooth and fast.
+2025-12-04 14:20:00 | CUST007 | Live chat agent was not helpful.
+2025-12-04 15:05:00 | CUST008 | Delivery arrived earlier than expected, great!
+2025-12-04 15:40:00 | CUST009 | Promo code didn’t apply at payment.
+2025-12-04 16:15:00 | CUST010 | Website loads slowly on mobile.
+2025-12-04 17:00:00 | CUST011 | Return process was easy, thank you.
+2025-12-04 17:25:00 | CUST012 | Packaging was damaged, product fine.
+2025-12-04 18:10:00 | CUST013 | Please add more payment options.
+2025-12-04 18:45:00 | CUST014 | Live chat resolved my billing question quickly.
+2025-12-04 19:20:00 | CUST015 | App notifications are too frequent, please reduce.
+2025-12-04 19:55:00 | CUST016 | Order tracking page shows errors intermittently.
+2025-12-04 20:30:00 | CUST017 | Checkout failed when using a gift card.
+2025-12-04 21:05:00 | CUST018 | Customer service was courteous and helpful.
+2025-12-04 21:40:00 | CUST019 | Product description lacked size details, confusing.

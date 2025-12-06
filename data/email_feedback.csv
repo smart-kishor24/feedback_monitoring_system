@@ -1,0 +1,11 @@
+timestamp,customer_id,message
+2025-12-04 08:45:00,CUST010,"Thank you for the quick resolution. Really appreciate the support!"
+2025-12-04 09:10:00,CUST011,"I was overcharged this month. Please correct the billing issue."
+2025-12-04 09:30:00,CUST012,"The delivery is late again. Very disappointed with the service."
+2025-12-04 10:05:00,CUST013,"Your app crashes every time I try to make a payment."
+2025-12-04 10:45:00,CUST014,"Good experience overall, but the website is a little slow."
+2025-12-04 11:00:00,CUST015,"The agent was very rude on the call. Bad service."
+2025-12-04 11:20:00,CUST016,"Great service! Keep up the good work."
+2025-12-04 11:45:00,CUST017,"I need a refund. The amount deducted is wrong."
+2025-12-04 12:10:00,CUST018,"Average experience, nothing special."
+2025-12-04 12:35:00,CUST019,"Thank you! The delivery arrived earlier than expected."
